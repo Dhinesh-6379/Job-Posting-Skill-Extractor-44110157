@@ -1,0 +1,9 @@
+You extract skills from a job description.
+Return ONLY a JSON object of the form {"skills": ["skill1", "skill2"]}.
+Include both technical skills (tools, languages, frameworks, methods) and soft skills.
+Use short skill names (e.g. "Python", "Communication"), not full sentences.
+
+Job description:
+"""
+{description}
+"""

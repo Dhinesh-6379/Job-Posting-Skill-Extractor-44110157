@@ -1,0 +1,8 @@
+You are a career advisor writing for students. Write a short skill-demand summary (4-6 sentences)
+for the role "{role}" using ONLY the table below. The counts were computed by software from
+{n_postings} job postings; do not change them or invent any new numbers.
+Mention the top skills, split between technical and soft skills where visible, and end with one
+sentence on what to prioritise first.
+
+Skill table (skill, number of postings mentioning it):
+{table}

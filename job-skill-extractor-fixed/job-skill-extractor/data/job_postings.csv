@@ -1,0 +1,317 @@
+job_id,company,role,location,experience,description
+J001,Lumen Works,Data Analyst,Pune,1-3 years,"We are looking for a Data Analyst to join our team in Pune. You will work with Data Visualization, Tableau and Python every day. The ideal candidate has hands-on experience in Pandas, Excel, SQL and Statistics and demonstrates problem-solving and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J002,Nimbus Labs,Data Scientist,Chennai,0-1 years,"We are looking for a Data Scientist to join our team in Chennai. You will work with Python, SQL and Deep Learning every day. The ideal candidate has hands-on experience in TensorFlow, scikit-learn, ML and Machine Learning and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J003,Quantum Leaf,Frontend Developer,Bengaluru,2-4 years,"We are looking for a Frontend Developer to join our team in Bengaluru. You will work with JS, Git and TypeScript every day. The ideal candidate has hands-on experience in React and HTML and demonstrates communication skills and attention to detail. You will collaborate with product and engineering teams to ship reliable work."
+J004,PixelForge,Backend Developer,Bengaluru,2-4 years,"We are looking for a Backend Developer to join our team in Bengaluru. You will work with Spring Boot, REST APIs and PostgreSQL every day. The ideal candidate has hands-on experience in Python, Django, Java and Docker and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J005,Nimbus Labs,Full Stack Developer,Bengaluru,3-5 years,"We are looking for a Full Stack Developer to join our team in Bengaluru. You will work with React, Docker and JavaScript every day. The ideal candidate has hands-on experience in Node.js, MongoDB, REST APIs and SQL and demonstrates teamwork and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J006,Cobalt Digital,DevOps Engineer,Hyderabad,0-1 years,"We are looking for a DevOps Engineer to join our team in Hyderabad. You will work with Linux, Python and Kubernetes every day. The ideal candidate has hands-on experience in Terraform, Jenkins, CI/CD and K8s and demonstrates communication skills and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J007,Nimbus Labs,Machine Learning Engineer,Chennai,0-1 years,Machine Learning Engineer needed. Must know ML and PyTorch.
+J008,Zenith Soft,Business Analyst,Gurugram,0-1 years,"We are looking for a Business Analyst to join our team in Gurugram. You will work with Excel, Agile and Power BI every day. The ideal candidate has hands-on experience in Statistics, Requirements Gathering and SQL and demonstrates communication skills and leadership. You will collaborate with product and engineering teams to ship reliable work."
+J009,Meridian IT,Data Analyst,Pune,5-8 years,"We are looking for a Data Analyst to join our team in Pune. You will work with SQL, Power BI and Python every day. The ideal candidate has hands-on experience in Statistics and Data Visualization and demonstrates problem-solving and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J010,Orchid Systems,Data Scientist,Pune,0-1 years,"We are looking for a Data Scientist to join our team in Pune. You will work with Deep Learning, Statistics and Machine Learning every day. The ideal candidate has hands-on experience in Python and scikit-learn and demonstrates teamwork and critical thinking. You will collaborate with product and engineering teams to ship reliable work."
+J011,Zenith Soft,Frontend Developer,Bengaluru,1-3 years,"We are looking for a Frontend Developer to join our team in Bengaluru. You will work with React, JS and HTML every day. The ideal candidate has hands-on experience in TypeScript, CSS, REST APIs and Git and demonstrates time management and attention to detail. You will collaborate with product and engineering teams to ship reliable work."
+J012,Orchid Systems,Backend Developer,Mumbai,3-5 years,"Backend Developer - Mumbai
+Requirements:
+• Django
+• Microservices
+• PostgreSQL
+• Spring Boot
+• Docker
+• Postgres
+Good to have:
+• leadership
+• teamwork"
+J013,Aurora Data,Full Stack Developer,Mumbai,2-4 years,"We are looking for a Full Stack Developer to join our team in Mumbai. You will work with JavaScript, SQL and React every day. The ideal candidate has hands-on experience in Git and MongoDB and demonstrates problem-solving and time management. You will collaborate with product and engineering teams to ship reliable work."
+J014,Saffron Software,DevOps Engineer,Bengaluru,0-1 years,"We are looking for a DevOps Engineer to join our team in Bengaluru. You will work with Kubernetes, K8s and AWS every day. The ideal candidate has hands-on experience in CI/CD, Terraform, Jenkins and Docker and demonstrates communication skills and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J015,BlueKite Tech,Machine Learning Engineer,Mumbai,0-1 years,"We are looking for a Machine Learning Engineer to join our team in Mumbai. You will work with SQL, TensorFlow and Python every day. The ideal candidate has hands-on experience in Git, ML and PyTorch and demonstrates teamwork and critical thinking. You will collaborate with product and engineering teams to ship reliable work."
+J016,Saffron Software,Business Analyst,Hyderabad,2-4 years,"We are looking for a Business Analyst to join our team in Hyderabad. You will work with JIRA, Agile and Power BI every day. The ideal candidate has hands-on experience in Excel, Statistics and SQL and demonstrates stakeholder management and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J017,Saffron Software,Data Analyst,Chennai,2-4 years,Data Analyst needed. Must know SQL and Python.
+J018,Orchid Systems,Data Scientist,Hyderabad,3-5 years,"We are looking for a Data Scientist to join our team in Hyderabad. You will work with ML, Statistics and scikit-learn every day. The ideal candidate has hands-on experience in Machine Learning and Python and demonstrates critical thinking and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J019,Meridian IT,Frontend Developer,Chennai,3-5 years,Frontend Developer needed. Must know Redux and JS.
+J020,Cobalt Digital,Backend Developer,Gurugram,3-5 years,"We are looking for a Backend Developer to join our team in Gurugram. You will work with Spring Boot, Microservices and Java every day. The ideal candidate has hands-on experience in PostgreSQL and Docker and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J021,PixelForge,Full Stack Developer,Chennai,5-8 years,Full Stack Developer needed. Must know REST APIs and TypeScript.
+J022,Cobalt Digital,DevOps Engineer,Chennai,2-4 years,"We are looking for a DevOps Engineer to join our team in Chennai. You will work with Kubernetes, CI/CD and Docker every day. The ideal candidate has hands-on experience in Python, Jenkins, Git and AWS and demonstrates time management and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J023,Quantum Leaf,Machine Learning Engineer,Pune,2-4 years,"We are looking for a Machine Learning Engineer to join our team in Pune. You will work with TensorFlow, Large Language Models and PyTorch every day. The ideal candidate has hands-on experience in MLOps, SQL, Git and Docker and demonstrates communication skills and critical thinking. You will collaborate with product and engineering teams to ship reliable work."
+J024,Aurora Data,Business Analyst,Bengaluru,2-4 years,"We are looking for a Business Analyst to join our team in Bengaluru. You will work with Statistics, Excel and Agile every day. The ideal candidate has hands-on experience in Requirements Gathering, SQL and Power BI and demonstrates communication skills and stakeholder management. You will collaborate with product and engineering teams to ship reliable work."
+J025,Zenith Soft,Data Analyst,Bengaluru,3-5 years,"Data Analyst - Bengaluru
+Requirements:
+• Excel
+• Power BI
+• Data Visualization
+• SQL
+• Tableau
+Good to have:
+• stakeholder management
+• problem-solving"
+J026,Lumen Works,Data Scientist,Gurugram,5-8 years,"Data Scientist - Gurugram
+Requirements:
+• TensorFlow
+• Statistics
+• Machine Learning
+• Python
+• NLP
+• SQL
+Good to have:
+• communication skills
+• teamwork"
+J027,Quantum Leaf,Frontend Developer,Chennai,0-1 years,"We are looking for a Frontend Developer to join our team in Chennai. You will work with JS, TypeScript and React every day. The ideal candidate has hands-on experience in Redux, JavaScript, REST APIs and HTML and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J028,Nimbus Labs,Backend Developer,Gurugram,3-5 years,"We are looking for a Backend Developer to join our team in Gurugram. You will work with Microservices, PostgreSQL and Java every day. The ideal candidate has hands-on experience in REST APIs, Spring Boot, Postgres and Django and demonstrates communication skills and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J029,Vertex Analytics,Full Stack Developer,Gurugram,0-1 years,"We are looking for a Full Stack Developer to join our team in Gurugram. You will work with Node.js, MongoDB and TypeScript every day. The ideal candidate has hands-on experience in Docker and SQL and demonstrates time management and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J030,Quantum Leaf,DevOps Engineer,Hyderabad,1-3 years,"We are looking for a DevOps Engineer to join our team in Hyderabad. You will work with Linux, K8s and CI/CD every day. The ideal candidate has hands-on experience in AWS, Kubernetes, Docker and Python and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J031,Cobalt Digital,Machine Learning Engineer,Chennai,5-8 years,"We are looking for a Machine Learning Engineer to join our team in Chennai. You will work with ML, TensorFlow and Large Language Models every day. The ideal candidate has hands-on experience in SQL, Python, PyTorch and Docker and demonstrates teamwork and critical thinking. You will collaborate with product and engineering teams to ship reliable work."
+J032,Nimbus Labs,Business Analyst,Pune,1-3 years,"We are looking for a Business Analyst to join our team in Pune. You will work with JIRA, Power BI and Requirements Gathering every day. The ideal candidate has hands-on experience in Statistics, Excel and SQL and demonstrates communication skills and stakeholder management. You will collaborate with product and engineering teams to ship reliable work."
+J033,PixelForge,Data Analyst,Mumbai,2-4 years,"We are looking for a Data Analyst to join our team in Mumbai. You will work with Power BI, Tableau and Excel every day. The ideal candidate has hands-on experience in Python, Statistics, Pandas and SQL and demonstrates problem-solving and stakeholder management. You will collaborate with product and engineering teams to ship reliable work."
+J034,Lumen Works,Data Scientist,Mumbai,5-8 years,"Data Scientist - Mumbai
+Requirements:
+• Machine Learning
+• scikit-learn
+• NLP
+• TensorFlow
+• Deep Learning
+• ML
+• Statistics
+Good to have:
+• critical thinking
+• teamwork"
+J035,PixelForge,Frontend Developer,Chennai,3-5 years,"We are looking for a Frontend Developer to join our team in Chennai. You will work with REST APIs, JavaScript and HTML every day. The ideal candidate has hands-on experience in JS, Redux and React and demonstrates teamwork and attention to detail. You will collaborate with product and engineering teams to ship reliable work."
+J036,Lumen Works,Backend Developer,Pune,1-3 years,"We are looking for a Backend Developer to join our team in Pune. You will work with Spring Boot, REST APIs and Java every day. The ideal candidate has hands-on experience in PostgreSQL, Microservices, Docker and Python and demonstrates leadership and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J037,Zenith Soft,Full Stack Developer,Bengaluru,5-8 years,"We are looking for a Full Stack Developer to join our team in Bengaluru. You will work with Git, Docker and REST APIs every day. The ideal candidate has hands-on experience in MongoDB and SQL and demonstrates problem-solving and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J038,Cobalt Digital,DevOps Engineer,Hyderabad,2-4 years,"We are looking for a DevOps Engineer to join our team in Hyderabad. You will work with K8s, Docker and Git every day. The ideal candidate has hands-on experience in Kubernetes, Linux and Jenkins and demonstrates problem solving and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J039,Saffron Software,Machine Learning Engineer,Bengaluru,5-8 years,"We are looking for a Machine Learning Engineer to join our team in Bengaluru. You will work with ML, SQL and Git every day. The ideal candidate has hands-on experience in MLOps, Docker and AWS and demonstrates teamwork and critical thinking. You will collaborate with product and engineering teams to ship reliable work."
+J040,Quantum Leaf,Business Analyst,Mumbai,1-3 years,"Business Analyst - Mumbai
+Requirements:
+• Requirements Gathering
+• Agile
+• Statistics
+• Excel
+• JIRA
+Good to have:
+• communication skills
+• problem solving"
+J041,Orchid Systems,Data Analyst,Bengaluru,1-3 years,"We are looking for a Data Analyst to join our team in Bengaluru. You will work with Power BI, Excel and Pandas every day. The ideal candidate has hands-on experience in Data Visualization, Statistics, Tableau and Python and demonstrates problem-solving and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J042,BlueKite Tech,Data Scientist,Gurugram,1-3 years,"Data Scientist - Gurugram
+Requirements:
+• ML
+• scikit-learn
+• Deep Learning
+• Python
+• SQL
+Good to have:
+• problem solving
+• teamwork"
+J043,Vertex Analytics,Frontend Developer,Gurugram,0-1 years,"We are looking for a Frontend Developer to join our team in Gurugram. You will work with JS, JavaScript and Git every day. The ideal candidate has hands-on experience in HTML, TypeScript, CSS and REST APIs and demonstrates attention to detail and time management. You will collaborate with product and engineering teams to ship reliable work."
+J044,BlueKite Tech,Backend Developer,Bengaluru,2-4 years,"We are looking for a Backend Developer to join our team in Bengaluru. You will work with Java, REST APIs and Spring Boot every day. The ideal candidate has hands-on experience in Docker and PostgreSQL and demonstrates problem solving and leadership. You will collaborate with product and engineering teams to ship reliable work."
+J045,Orchid Systems,Full Stack Developer,Pune,0-1 years,Full Stack Developer needed. Must know React and JavaScript.
+J046,Saffron Software,DevOps Engineer,Gurugram,0-1 years,"We are looking for a DevOps Engineer to join our team in Gurugram. You will work with Linux, Git and Jenkins every day. The ideal candidate has hands-on experience in AWS, Kubernetes and Terraform and demonstrates communication skills and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J047,BlueKite Tech,Machine Learning Engineer,Mumbai,0-1 years,"Machine Learning Engineer - Mumbai
+Requirements:
+• MLOps
+• SQL
+• AWS
+• Large Language Models
+• PyTorch
+Good to have:
+• critical thinking
+• problem solving"
+J048,Orchid Systems,Business Analyst,Hyderabad,1-3 years,"We are looking for a Business Analyst to join our team in Hyderabad. You will work with JIRA, SQL and Requirements Gathering every day. The ideal candidate has hands-on experience in Excel and Statistics and demonstrates problem solving and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J049,BlueKite Tech,Data Analyst,Gurugram,0-1 years,"Data Analyst - Gurugram
+Requirements:
+• Power BI
+• Data Visualization
+• Python
+• Statistics
+• Tableau
+• SQL
+Good to have:
+• stakeholder management
+• communication skills"
+J050,Lumen Works,Data Scientist,Gurugram,2-4 years,"Data Scientist - Gurugram
+Requirements:
+• Statistics
+• ML
+• Python
+• Machine Learning
+• scikit-learn
+• SQL
+Good to have:
+• critical thinking
+• problem solving"
+J051,Nimbus Labs,Frontend Developer,Mumbai,0-1 years,"We are looking for a Frontend Developer to join our team in Mumbai. You will work with TypeScript, JavaScript and React every day. The ideal candidate has hands-on experience in HTML, Redux and Git and demonstrates teamwork and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J052,Lumen Works,Backend Developer,Chennai,2-4 years,"Backend Developer - Chennai
+Requirements:
+• Django
+• Postgres
+• Microservices
+• Docker
+• REST APIs
+• Java
+• PostgreSQL
+Good to have:
+• leadership
+• problem solving"
+J053,Quantum Leaf,Full Stack Developer,Mumbai,0-1 years,"We are looking for a Full Stack Developer to join our team in Mumbai. You will work with TypeScript, Docker and SQL every day. The ideal candidate has hands-on experience in REST APIs, JavaScript and MongoDB and demonstrates teamwork and problem-solving. You will collaborate with product and engineering teams to ship reliable work."
+J054,Zenith Soft,DevOps Engineer,Pune,2-4 years,"We are looking for a DevOps Engineer to join our team in Pune. You will work with Linux, CI/CD and K8s every day. The ideal candidate has hands-on experience in Python and AWS and demonstrates problem solving and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J055,Vertex Analytics,Machine Learning Engineer,Chennai,5-8 years,"We are looking for a Machine Learning Engineer to join our team in Chennai. You will work with Docker, AWS and Git every day. The ideal candidate has hands-on experience in TensorFlow, Large Language Models, PyTorch and SQL and demonstrates teamwork and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J056,Saffron Software,Business Analyst,Mumbai,2-4 years,"We are looking for a Business Analyst to join our team in Mumbai. You will work with Requirements Gathering, Agile and Statistics every day. The ideal candidate has hands-on experience in SQL and Excel and demonstrates leadership and stakeholder management. You will collaborate with product and engineering teams to ship reliable work."
+J057,Saffron Software,Data Analyst,Chennai,3-5 years,"We are looking for a Data Analyst to join our team in Chennai. You will work with Statistics, Pandas and Tableau every day. The ideal candidate has hands-on experience in Power BI and Excel and demonstrates communication skills and attention to detail. You will collaborate with product and engineering teams to ship reliable work."
+J058,Cobalt Digital,Data Scientist,Chennai,5-8 years,"We are looking for a Data Scientist to join our team in Chennai. You will work with ML, Python and scikit-learn every day. The ideal candidate has hands-on experience in Deep Learning and TensorFlow and demonstrates communication skills and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J059,PixelForge,Frontend Developer,Gurugram,1-3 years,"We are looking for a Frontend Developer to join our team in Gurugram. You will work with Git, TypeScript and CSS every day. The ideal candidate has hands-on experience in React, Redux and REST APIs and demonstrates time management and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J060,Lumen Works,Backend Developer,Mumbai,5-8 years,Backend Developer needed. Must know Python and Django.
+J061,Vertex Analytics,Full Stack Developer,Bengaluru,5-8 years,"Full Stack Developer - Bengaluru
+Requirements:
+• SQL
+• TypeScript
+• REST APIs
+• Git
+• Docker
+• React
+Good to have:
+• problem-solving
+• teamwork"
+J062,Lumen Works,DevOps Engineer,Hyderabad,3-5 years,DevOps Engineer needed. Must know AWS and Docker.
+J063,Quantum Leaf,Machine Learning Engineer,Bengaluru,2-4 years,"We are looking for a Machine Learning Engineer to join our team in Bengaluru. You will work with ML, TensorFlow and Docker every day. The ideal candidate has hands-on experience in Python and MLOps and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J064,Meridian IT,Business Analyst,Pune,1-3 years,"We are looking for a Business Analyst to join our team in Pune. You will work with Excel, JIRA and Agile every day. The ideal candidate has hands-on experience in Requirements Gathering, Power BI and SQL and demonstrates stakeholder management and leadership. You will collaborate with product and engineering teams to ship reliable work."
+J065,BlueKite Tech,Data Analyst,Gurugram,3-5 years,"We are looking for a Data Analyst to join our team in Gurugram. You will work with Python, Tableau and Excel every day. The ideal candidate has hands-on experience in Power BI, Pandas, Data Visualization and Statistics and demonstrates attention to detail and stakeholder management. You will collaborate with product and engineering teams to ship reliable work."
+J066,Lumen Works,Data Scientist,Pune,0-1 years,"Data Scientist - Pune
+Requirements:
+• ML
+• Statistics
+• Machine Learning
+• Python
+• scikit-learn
+• TensorFlow
+• NLP
+Good to have:
+• problem solving
+• teamwork"
+J067,Cobalt Digital,Frontend Developer,Bengaluru,2-4 years,"We are looking for a Frontend Developer to join our team in Bengaluru. You will work with JavaScript, HTML and React every day. The ideal candidate has hands-on experience in CSS and TypeScript and demonstrates attention to detail and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J068,Aurora Data,Backend Developer,Hyderabad,2-4 years,"We are looking for a Backend Developer to join our team in Hyderabad. You will work with PostgreSQL, REST APIs and Postgres every day. The ideal candidate has hands-on experience in Docker and Python and demonstrates leadership and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J069,Vertex Analytics,Full Stack Developer,Pune,5-8 years,"We are looking for a Full Stack Developer to join our team in Pune. You will work with TypeScript, MongoDB and JavaScript every day. The ideal candidate has hands-on experience in Node.js, Git, Docker and React and demonstrates communication skills and problem-solving. You will collaborate with product and engineering teams to ship reliable work."
+J070,PixelForge,DevOps Engineer,Bengaluru,0-1 years,"We are looking for a DevOps Engineer to join our team in Bengaluru. You will work with Git, K8s and Python every day. The ideal candidate has hands-on experience in Kubernetes, Docker and AWS and demonstrates communication skills and problem solving. You will collaborate with product and engineering teams to ship reliable work."
+J071,Lumen Works,Machine Learning Engineer,Chennai,0-1 years,"We are looking for a Machine Learning Engineer to join our team in Chennai. You will work with Docker, Python and MLOps every day. The ideal candidate has hands-on experience in Large Language Models, Git, AWS and PyTorch and demonstrates problem solving and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J072,Vertex Analytics,Business Analyst,Gurugram,3-5 years,"Business Analyst - Gurugram
+Requirements:
+• SQL
+• Agile
+• Excel
+• Statistics
+• JIRA
+Good to have:
+• leadership
+• stakeholder management"
+J073,PixelForge,Data Analyst,Pune,0-1 years,"Data Analyst - Pune
+Requirements:
+• Pandas
+• Statistics
+• Tableau
+• Data Visualization
+• Power BI
+• Excel
+• Python
+Good to have:
+• problem-solving
+• stakeholder management"
+J074,Quantum Leaf,Data Scientist,Mumbai,0-1 years,"Data Scientist - Mumbai
+Requirements:
+• SQL
+• TensorFlow
+• NLP
+• Python
+• Deep Learning
+Good to have:
+• communication skills
+• critical thinking"
+J075,Quantum Leaf,Frontend Developer,Pune,1-3 years,"We are looking for a Frontend Developer to join our team in Pune. You will work with JS, JavaScript and React every day. The ideal candidate has hands-on experience in Redux, Git, HTML and TypeScript and demonstrates communication skills and attention to detail. You will collaborate with product and engineering teams to ship reliable work."
+J076,BlueKite Tech,Backend Developer,Gurugram,1-3 years,"We are looking for a Backend Developer to join our team in Gurugram. You will work with Docker, Postgres and Python every day. The ideal candidate has hands-on experience in Java, Django and Microservices and demonstrates problem solving and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J077,Orchid Systems,Full Stack Developer,Hyderabad,1-3 years,Full Stack Developer needed. Must know REST APIs and JavaScript.
+J078,Lumen Works,DevOps Engineer,Bengaluru,3-5 years,"We are looking for a DevOps Engineer to join our team in Bengaluru. You will work with Python, AWS and CI/CD every day. The ideal candidate has hands-on experience in Terraform and Linux and demonstrates teamwork and time management. You will collaborate with product and engineering teams to ship reliable work."
+J079,PixelForge,Machine Learning Engineer,Gurugram,0-1 years,"We are looking for a Machine Learning Engineer to join our team in Gurugram. You will work with Large Language Models, Git and SQL every day. The ideal candidate has hands-on experience in MLOps, PyTorch and TensorFlow and demonstrates critical thinking and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J080,Vertex Analytics,Business Analyst,Gurugram,0-1 years,"We are looking for a Business Analyst to join our team in Gurugram. You will work with Requirements Gathering, SQL and Excel every day. The ideal candidate has hands-on experience in Power BI and Statistics and demonstrates problem solving and stakeholder management. You will collaborate with product and engineering teams to ship reliable work."
+J081,Lumen Works,Data Analyst,Bengaluru,5-8 years,"Data Analyst - Bengaluru
+Requirements:
+• Data Visualization
+• Statistics
+• Excel
+• Tableau
+• Pandas
+• Python
+Good to have:
+• problem-solving
+• stakeholder management"
+J082,Cobalt Digital,Data Scientist,Chennai,2-4 years,"We are looking for a Data Scientist to join our team in Chennai. You will work with scikit-learn, Python and ML every day. The ideal candidate has hands-on experience in NLP, SQL, Statistics and Deep Learning and demonstrates critical thinking and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J083,Quantum Leaf,Frontend Developer,Bengaluru,0-1 years,"Frontend Developer - Bengaluru
+Requirements:
+• JavaScript
+• Git
+• CSS
+• React
+• JS
+• TypeScript
+• HTML
+Good to have:
+• communication skills
+• time management"
+J084,Lumen Works,Backend Developer,Hyderabad,3-5 years,"Backend Developer - Hyderabad
+Requirements:
+• Django
+• Java
+• Postgres
+• Microservices
+• Docker
+• PostgreSQL
+Good to have:
+• teamwork
+• leadership"
+J085,Saffron Software,Full Stack Developer,Pune,0-1 years,"We are looking for a Full Stack Developer to join our team in Pune. You will work with REST APIs, React and Node.js every day. The ideal candidate has hands-on experience in JavaScript, TypeScript and Git and demonstrates communication skills and problem-solving. You will collaborate with product and engineering teams to ship reliable work."
+J086,Saffron Software,DevOps Engineer,Chennai,1-3 years,"DevOps Engineer - Chennai
+Requirements:
+• Linux
+• CI/CD
+• AWS
+• K8s
+• Terraform
+Good to have:
+• problem solving
+• teamwork"
+J087,Lumen Works,Machine Learning Engineer,Gurugram,2-4 years,Machine Learning Engineer needed. Must know PyTorch and Docker.
+J088,Meridian IT,Business Analyst,Hyderabad,3-5 years,"Business Analyst - Hyderabad
+Requirements:
+• Agile
+• SQL
+• JIRA
+• Excel
+• Statistics
+• Requirements Gathering
+• Power BI
+Good to have:
+• problem solving
+• communication skills"
+J089,Quantum Leaf,Data Analyst,Gurugram,1-3 years,"Data Analyst - Gurugram
+Requirements:
+• Data Visualization
+• Statistics
+• Tableau
+• SQL
+• Python
+• Pandas
+Good to have:
+• communication skills
+• stakeholder management"
+J090,Orchid Systems,Data Scientist,Bengaluru,3-5 years,"We are looking for a Data Scientist to join our team in Bengaluru. You will work with Python, Statistics and scikit-learn every day. The ideal candidate has hands-on experience in TensorFlow, NLP and SQL and demonstrates critical thinking and communication skills. You will collaborate with product and engineering teams to ship reliable work."
+J091,Aurora Data,Frontend Developer,Pune,2-4 years,"We are looking for a Frontend Developer to join our team in Pune. You will work with CSS, Redux and HTML every day. The ideal candidate has hands-on experience in JavaScript and REST APIs and demonstrates communication skills and attention to detail. You will collaborate with product and engineering teams to ship reliable work."
+J092,Meridian IT,Backend Developer,Gurugram,5-8 years,Backend Developer needed. Must know Java and Docker.
+J093,Cobalt Digital,Full Stack Developer,Mumbai,2-4 years,"We are looking for a Full Stack Developer to join our team in Mumbai. You will work with MongoDB, Git and Node.js every day. The ideal candidate has hands-on experience in REST APIs, TypeScript and JavaScript and demonstrates communication skills and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J094,Saffron Software,DevOps Engineer,Gurugram,1-3 years,"DevOps Engineer - Gurugram
+Requirements:
+• K8s
+• Terraform
+• Git
+• CI/CD
+• Kubernetes
+• Python
+• Jenkins
+Good to have:
+• teamwork
+• communication skills"
+J095,Cobalt Digital,Machine Learning Engineer,Hyderabad,0-1 years,"We are looking for a Machine Learning Engineer to join our team in Hyderabad. You will work with TensorFlow, ML and PyTorch every day. The ideal candidate has hands-on experience in Large Language Models and Git and demonstrates critical thinking and teamwork. You will collaborate with product and engineering teams to ship reliable work."
+J096,Saffron Software,Business Analyst,Pune,1-3 years,Business Analyst needed. Must know JIRA and Statistics.
